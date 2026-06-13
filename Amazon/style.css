@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    font-family: Arial;
+    box-sizing: border-boxS;
+    padding: 0;
+}
+.navbar{
+    height: 60px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    align-items: center;
+}
+.nav-logo{
+    height: 50px;
+    width: 100px;
+}
+.logo{
+    height: 50px;
+    width: 100%;
+    background-size: cover;
+    background-image: url("amazon_logo.png");
+}
+.border{
+    border: 1.5px sloid transparent;
+}
+.border:hover{
+    border: 1.5px solid white;
+}
+/* box2 */
+.add-first{
+    color: #CCCCCC;
+    font-size: 0.8em;
+    margin-left: 25px;
+}
+.add-last{
+    color: #FFFFFF;
+    font-size: 1em;
+    margin-left: 3px;
+}
+.add-icon{
+    display: flex;
+    align-items: center;
+}
